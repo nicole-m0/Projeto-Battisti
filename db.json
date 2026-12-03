@@ -8,6 +8,17 @@
       "cost": 0,
       "services": [],
       "id": "SA0esJC2q1Q"
+    },
+    {
+      "name": "teste1",
+      "budget": "3000",
+      "category": {
+        "id": "3",
+        "name": "Design"
+      },
+      "cost": 0,
+      "services": [],
+      "id": "pzT28uy7sj8"
     }
   ],
   "categories": [
