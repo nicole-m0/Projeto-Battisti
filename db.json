@@ -2,7 +2,7 @@
   "projects": [
     {
       "name": "teste1",
-      "budget": "3000",
+      "budget": "2500",
       "category": {
         "id": "3",
         "name": "Design"
